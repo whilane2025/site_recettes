@@ -10,9 +10,8 @@ body {
 
 div.contenu {
     background-color: white;
-    margin: 60px 10% 80px 10%; 
-    padding: 0px 30px 30px 30px;
-    min-width: 350px;
+    margin: 40px 8px 40px 8px; 
+    padding: 0px 8px 20px 8px;
     box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.1);
     overflow: visible;
 }
@@ -74,18 +73,18 @@ table.info {
     width: 100%; 
     color:white; 
     background-color: #6C829DC0; 
-    height: 80px;
+    height: 50px;
 }
             
 table.info th {
-    font-size: 16px;
+    font-size: 14px;
     vertical-align: bottom;
     padding: 8px;
 }
             
 table.info td {
     text-align: center;
-    font-size: 14px;
+    font-size: 12px;
     vertical-align: top;
 }
             
@@ -98,8 +97,7 @@ img.info {
 }
 
 div.colonne {
-    width: 45%;
-    margin-top: 20px;
+    width: 100%;
 }
 
 div.colonne h2 {
@@ -110,14 +108,10 @@ div.colonne h2 {
 }
 
 div.colonne1 {
-    /* background-color: lightblue; */
     display: inline-block;
     margin-right: 10%;
 }
 
-div.colonne2 {
-    float: right;
-}
 
 div.liste p {
     border: 1px solid lightgray;
@@ -149,5 +143,51 @@ table.preparation td.preparation_etape {
     font-size: 14;
     padding-left: 10px;
     padding-bottom: 10px;
+}
+
+/* Styles pour ordinateur */
+@media only screen and (min-width: 768px) {
+    div.contenu {
+        margin: 60px 10% 80px 10%; 
+        padding: 0px 30px 30px 30px;
+        min-width: 350px;  
+    }
+
+    table.info {
+        height: 80px;
+    }
+
+    table.info th {
+        font-size: 16px;
+    }
+                
+    table.info td {
+        font-size: 14px;
+    }
+
+    div.colonne {
+        width: 45%;
+        margin-top: 20px;
+    }
+
+    div.colonne1 {
+        margin-right: 10%;
+    }
+
+    div.colonne2 {
+        float: right;
+    }
+}
+    /* On veut éviter que notre contenu s'agrandisse indéfiniment lorsque l'écran s'élargit, 
+    donc on veut figer la taille à une certaine largeur pour éviter une déformation du contenu */
+    @media only screen and (min-width: 900px) {
+        div.contenu {
+        margin: auto; 
+        margin-right: auto;
+        margin-top: 60px;
+        margin-bottom: 80px;
+        max-width: 640px;  
+    }
+
 }
 
